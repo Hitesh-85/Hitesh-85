@@ -1,26 +1,183 @@
-<h1 align="center">Hi 👋, I'm Hitesh Kumar Nag</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 👋 Hi, I'm Hitesh Kumar Nag
 
-- 🔭 I’m currently working on [LastCircle](https://github.com/Hitesh-85/FinalCircle)
+<h3 align="center">Full Stack Developer | Generative AI Enthusiast | Problem Solver</h3>
 
-- 🌱 I’m currently learning **GenAI, Agentic AI, LLMs, LangChain & LangGraph**
-
-- 👯 I’m looking to collaborate on [ClarimedAI](https://github.com/Hitesh-85/SimplyMedi)
-
-- 🤝 I’m looking for help with [RealTalkAI](https://github.com/Hitesh-85/RealTalk-AI)
-
-- 💬 Ask me about **React, Next.js, Node.js, GenAI, LLMs, and Google Gemini API**
-
-- 📫 How to reach me **hiteshranchi13579@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1lC3izu_qOeGGXVMR1SdWWTteD5SARLMP/view?usp=drive_link](https://drive.google.com/file/d/1lC3izu_qOeGGXVMR1SdWWTteD5SARLMP/view?usp=drive_link)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/hiteshkumarnag/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/hiteshkumarnag/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/hitesh_8503/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/hitesh_8503/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://www.geeksforgeeks.org/profile/hiteshrandskd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://www.geeksforgeeks.org/profile/hiteshrandskd" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Exploring+Generative+AI+%26+LLMs;Learning+Agentic+AI+%26+RAG;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/Hitesh-85">
+    <img src="https://komarev.com/ghpvc/?username=Hitesh-85&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+  </a>
+  <a href="https://github.com/Hitesh-85?tab=followers">
+    <img src="https://img.shields.io/github/followers/Hitesh-85?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers" />
+  </a>
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Final-year B.E. Computer Science student at **Bangalore Institute of Technology**.
+- 💻 Interested in Full Stack Development, Backend Engineering, and Software Development.
+- 🤖 Currently exploring **Generative AI, LLMs, Agentic AI, LangChain, and LangGraph**.
+- 🔭 Building projects that combine practical software engineering with AI.
+- 🌱 Continuously learning Data Structures, Algorithms, System Design, and Computer Science fundamentals.
+- 💬 Ask me about React, Next.js, Node.js, REST APIs, MongoDB, PostgreSQL, and Google Gemini API.
+- 🤝 Open to collaborating on interesting software and AI projects.
+- 📫 Reach me at: **hiteshranchi13579@gmail.com**
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,figma" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Databases & Caching
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
+</p>
+
+### AI / Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logo=graphql&logoColor=white" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,bash,postman,jenkins" />
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🚀 FinalCircle</h3>
+      <p align="center">
+        <a href="https://github.com/Hitesh-85/FinalCircle">
+          <img src="https://img.shields.io/badge/View%20Project-GitHub-blue?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+      <p align="center">
+        A platform designed to support tournament and organization management through a centralized application.
+      </p>
+      <p align="center"><b>Focus:</b> Full Stack Development · REST APIs · Database Management</p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🧠 ClariMed AI</h3>
+      <p align="center">
+        <a href="https://github.com/Hitesh-85/SimplyMedi">
+          <img src="https://img.shields.io/badge/View%20Project-GitHub-blue?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+      <p align="center">
+        An AI-powered medical document processing application supporting PDF and Word documents.
+      </p>
+      <p align="center"><b>Stack:</b> React · Node.js · PostgreSQL · Sequelize · S3 · Tesseract · Gemini</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">💬 RealTalk AI</h3>
+      <p align="center">
+        <a href="https://github.com/Hitesh-85/RealTalk-AI">
+          <img src="https://img.shields.io/badge/View%20Project-GitHub-blue?style=for-the-badge&logo=github" />
+        </a>
+      </p>
+      <p align="center">
+        An anonymous feedback platform where users can share feedback through unique links, with AI-powered message suggestions.
+      </p>
+      <p align="center"><b>Stack:</b> Next.js · MongoDB · NextAuth · Resend · Google Gemini</p>
+    </td>
+    <td width="50%">
+      <h3 align="center">✨ More Projects</h3>
+      <p align="center">
+        <a href="https://github.com/Hitesh-85?tab=repositories">
+          <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p align="center">
+        Exploring new technologies, building applications, and improving my software engineering skills.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hitesh-85&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hitesh-85&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hitesh-85&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hitesh-85&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hitesh-85/Hitesh-85/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hiteshkumarnag/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:hiteshranchi13579@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/hitesh_8503/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://www.geeksforgeeks.org/user/hiteshrandskd/">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+  </a>
+  <a href="https://github.com/Hitesh-85">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>✨ Building, Learning, and Improving Every Day!</b>
+</p>
+
+<p align="center">
+  ⭐ If you find my projects interesting, consider giving them a star!
+</p>
