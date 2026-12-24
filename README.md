@@ -149,11 +149,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img
-    src="https://github.com/Hitesh-85/Hitesh-85/blob/output/github-contribution-grid-snake.svg?raw=true"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+  <img src="https://raw.githubusercontent.com/Hitesh-85/Hitesh-85/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </p>
 
 ---
